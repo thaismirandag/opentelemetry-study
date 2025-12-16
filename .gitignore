@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+*.egg
+*.env
+.env
+.env.*
+venv/
+ENV/
+.venv/
+
+# VS Code
+.vscode/
+
+# Docker
+.docker/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Test and coverage
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Misc
+*.sqlite3
+
+# Ignore environment example
+!env.example
+
+# Ignore local files
+*.local
+
+# Ignore compiled files
+*.o
+*.out
+*.class
+
+# Ignore docker-compose override
+compose.override.yaml
